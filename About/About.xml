@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Apparel Bonus Search</name>
+  <author>arkstreak</author>
+  <packageId>arkstreak.apparelbonussearch</packageId>
+  <modVersion>1.0.2</modVersion>
+  <description>Finds apparel by the stats it changes while worn. Type a stat e.g. "speed" in the search box of an apparel policy, storage or bill filter to list apparel that affects anything related to speed, along with the usual name matches. Start with + for apparel that raises the stat, or with - for apparel that lowers it. Works for any stat that can be modified by apparel, including those added by mods.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>LazyFridayStudio.UIRethemed.Core</li>
+    <li>LazyFridayStudio.UIRethemed.Assign</li>
+    <li>Dubwise.DubsMintMenus</li>
+  </loadAfter>
+</ModMetaData>
