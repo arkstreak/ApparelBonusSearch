@@ -32,7 +32,7 @@ Harmony is the only requirement. Can be safely added or removed mid-game.
 
 ### Steam Installation
 1. Subscribe to [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
-2. Subscribe to [Apparel Bonus Search]() on Steam Workshop
+2. Subscribe to [Apparel Bonus Search](https://steamcommunity.com/sharedfiles/filedetails/?id=3865610368) on Steam Workshop
 3. Enable `Apparel Bonus Search` in the Mods menu, after Harmony and any UI mods listed under Compatibility
 
 
